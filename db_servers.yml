@@ -1,0 +1,37 @@
+---
+# PostgreSQL Version
+postgresql_version: "15"
+
+# PostgreSQL Databases to create
+postgresql_databases:
+  - name: appdb
+    encoding: UTF-8
+    lc_collate: en_US.UTF-8
+    lc_ctype: en_US.UTF-8
+  - name: analyticsdb
+    encoding: UTF-8
+    lc_collate: en_US.UTF-8
+    lc_ctype: en_US.UTF-8
+
+# PostgreSQL Users to create
+postgresql_users:
+  - name: appuser
+    password: "{{ vault_appuser_password }}"
+    db: appdb
+    priv: ALL
+    role_attr_flags: LOGIN
+  - name: readonly_user
+    password: "{{ vault_readonly_password }}"
+    db: appdb
+    priv: SELECT
+    role_attr_flags: LOGIN
+
+# PostgreSQL config tuning
+postgresql_max_connections: 100
+postgresql_shared_buffers: "256MB"
+postgresql_effective_cache_size: "768MB"
+postgresql_work_mem: "4MB"
+
+# Backup settings
+postgresql_backup_dir: /var/backups/postgresql
+postgresql_backup_retention_days: 7

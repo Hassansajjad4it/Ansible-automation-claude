@@ -1,0 +1,36 @@
+---
+# roles/postgresql/tasks/users.yml
+
+- name: Create PostgreSQL users
+  become_user: postgres
+  postgresql_user:
+    name: "{{ item.name }}"
+    password: "{{ item.password }}"
+    role_attr_flags: "{{ item.role_attr_flags | default('LOGIN') }}"
+    state: present
+  loop: "{{ postgresql_users }}"
+  no_log: true
+  when: postgresql_users | length > 0
+
+- name: Grant privileges to users
+  become_user: postgres
+  postgresql_privs:
+    db: "{{ item.db }}"
+    privs: "{{ item.priv }}"
+    type: database
+    role: "{{ item.name }}"
+    state: present
+  loop: "{{ postgresql_users }}"
+  when: postgresql_users | length > 0
+
+- name: Revoke public schema access from PUBLIC role (security hardening)
+  become_user: postgres
+  postgresql_privs:
+    db: "{{ item.name }}"
+    privs: CREATE
+    type: schema
+    objs: public
+    role: PUBLIC
+    state: absent
+  loop: "{{ postgresql_databases }}"
+  when: postgresql_databases | length > 0

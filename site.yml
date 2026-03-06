@@ -1,0 +1,11 @@
+---
+# playbooks/site.yml — Main entry point playbook
+
+- name: Full PostgreSQL Setup
+  hosts: db_servers
+  become: yes
+  vars_files:
+    - ../group_vars/vault.yml
+
+  roles:
+    - postgresql
