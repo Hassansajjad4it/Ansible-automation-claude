@@ -1,6 +1,4 @@
 ---
-# roles/postgresql/tasks/databases.yml
-
 - name: Create PostgreSQL databases
   become_user: postgres
   postgresql_db:
@@ -8,17 +6,10 @@
     encoding: "{{ item.encoding | default('UTF-8') }}"
     lc_collate: "{{ item.lc_collate | default('en_US.UTF-8') }}"
     lc_ctype: "{{ item.lc_ctype | default('en_US.UTF-8') }}"
+    template: template0
     state: present
   loop: "{{ postgresql_databases }}"
   when: postgresql_databases | length > 0
-
-- name: Run initial SQL schema if provided
-  become_user: postgres
-  postgresql_query:
-    db: "{{ item.name }}"
-    query: "{{ lookup('file', item.schema_file) }}"
-  loop: "{{ postgresql_databases }}"
-  when: item.schema_file is defined
 
 - name: Show created databases
   become_user: postgres

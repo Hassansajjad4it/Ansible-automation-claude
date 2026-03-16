@@ -1,0 +1,15 @@
+---
+- name: Import install tasks
+  import_tasks: install.yml
+
+- name: Import configure tasks
+  import_tasks: configure.yml
+
+- name: Import database tasks
+  import_tasks: databases.yml
+
+- name: Import users tasks
+  import_tasks: users.yml
+
+- name: Import backup tasks
+  import_tasks: backup.yml

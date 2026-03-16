@@ -1,0 +1,359 @@
+2026-03-06 11:38:15,160 p=21830 u=hassan n=ansible | Starting galaxy collection install process
+2026-03-06 11:38:15,435 p=21830 u=hassan n=ansible | Nothing to do. All requested collections are already installed. If you want to reinstall them, consider using `--force`.
+2026-03-06 11:38:24,226 p=21858 u=hassan n=ansible | [WARNING]: Unable to parse /home/hassan/Ansible-automation-claude/inventory/hosts.ini as an inventory source
+
+2026-03-06 11:38:24,227 p=21858 u=hassan n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-03-06 11:38:24,233 p=21858 u=hassan n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does
+not match 'all'
+
+2026-03-06 11:40:28,494 p=22617 u=hassan n=ansible | [WARNING]: Unable to parse /home/hassan/Ansible-automation-claude/inventory/hosts.ini as an inventory source
+
+2026-03-06 11:40:28,494 p=22617 u=hassan n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-03-06 11:40:28,497 p=22617 u=hassan n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does
+not match 'all'
+
+2026-03-06 11:42:09,205 p=23178 u=hassan n=ansible | [WARNING]: Unable to parse /home/hassan/Ansible-automation-claude/inventory/hosts.ini as an inventory source
+
+2026-03-06 11:42:09,205 p=23178 u=hassan n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-03-06 11:42:09,210 p=23178 u=hassan n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does
+not match 'all'
+
+2026-03-06 11:43:25,778 p=23628 u=hassan n=ansible | [WARNING]: Unable to parse /home/hassan/Ansible-automation-claude/inventory/hosts.ini as an inventory source
+
+2026-03-06 11:43:25,779 p=23628 u=hassan n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-03-06 11:43:25,782 p=23628 u=hassan n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does
+not match 'all'
+
+2026-03-06 11:43:41,872 p=23721 u=hassan n=ansible | [WARNING]: Unable to parse /home/hassan/Ansible-automation-claude/inventory/hosts.ini as an inventory source
+
+2026-03-06 11:43:41,872 p=23721 u=hassan n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-03-06 11:43:41,875 p=23721 u=hassan n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does
+not match 'all'
+
+2026-03-06 11:43:56,403 p=23809 u=hassan n=ansible | [WARNING]: Unable to parse /home/hassan/Ansible-automation-claude/inventory/hosts.ini as an inventory source
+
+2026-03-06 11:43:56,403 p=23809 u=hassan n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-03-06 11:43:56,405 p=23809 u=hassan n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does
+not match 'all'
+
+2026-03-06 11:44:13,803 p=23896 u=hassan n=ansible | [WARNING]: Unable to parse /home/hassan/Ansible-automation-claude/inventory/hosts.ini as an inventory source
+
+2026-03-06 11:44:13,803 p=23896 u=hassan n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2026-03-06 11:44:13,806 p=23896 u=hassan n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does
+not match 'all'
+
+2026-03-06 11:46:22,282 p=24544 u=hassan n=ansible | db01 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: ssh: connect to host 52.43.224.125 port 22: Connection timed out",
+    "unreachable": true
+}
+2026-03-06 11:47:18,182 p=24873 u=hassan n=ansible | db01 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: ssh: connect to host 52.43.224.125 port 22: Connection timed out",
+    "unreachable": true
+}
+2026-03-06 11:48:23,014 p=25237 u=hassan n=ansible | db01 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: ssh: connect to host 52.43.224.125 port 22: Connection timed out",
+    "unreachable": true
+}
+2026-03-06 12:05:40,647 p=30835 u=hassan n=ansible | db01 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: ssh: connect to host 52.43.224.125 port 22: Connection timed out",
+    "unreachable": true
+}
+2026-03-06 12:26:54,749 p=37705 u=hassan n=ansible | db01 | SUCCESS => {
+    "changed": false,
+    "ping": "pong"
+}
+2026-03-06 12:27:40,873 p=38014 u=hassan n=ansible | ERROR! the playbook: playbooks/site.yml could not be found
+2026-03-06 12:28:06,604 p=38149 u=hassan n=ansible | ERROR! the playbook: playbooks/site.yml could not be found
+2026-03-06 12:30:37,128 p=38983 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] *******************************************************************************************************************
+2026-03-06 12:30:37,151 p=38983 u=hassan n=ansible | TASK [Gathering Facts] *************************************************************************************************************************
+2026-03-06 12:30:43,195 p=38983 u=hassan n=ansible | ok: [db01]
+2026-03-06 12:30:43,201 p=38983 u=hassan n=ansible | PLAY RECAP *************************************************************************************************************************************
+2026-03-06 12:30:43,201 p=38983 u=hassan n=ansible | db01                       : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-03-06 12:31:54,758 p=39418 u=hassan n=ansible | [WARNING]: file /home/hassan/Ansible-automation-claude/roles/postgresql/tasks/configure.yml is empty and had no tasks
+to include
+
+2026-03-06 12:31:54,782 p=39418 u=hassan n=ansible | [WARNING]: file /home/hassan/Ansible-automation-claude/roles/postgresql/tasks/backup.yml is empty and had no tasks to
+include
+
+2026-03-06 12:31:54,794 p=39418 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] *******************************************************************************************
+2026-03-06 12:31:54,804 p=39418 u=hassan n=ansible | TASK [Gathering Facts] *************************************************************************************************
+2026-03-06 12:32:01,972 p=39418 u=hassan n=ansible | ok: [db01]
+2026-03-06 12:32:01,977 p=39418 u=hassan n=ansible | TASK [postgresql : Install required system packages] *******************************************************************
+2026-03-06 12:34:20,289 p=39418 u=hassan n=ansible |  [ERROR]: User interrupted execution
+
+2026-03-06 12:34:53,599 p=40467 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] *******************************************************************************************
+2026-03-06 12:34:53,608 p=40467 u=hassan n=ansible | TASK [Gathering Facts] *************************************************************************************************
+2026-03-06 12:34:56,568 p=40467 u=hassan n=ansible | ok: [db01]
+2026-03-06 12:34:56,573 p=40467 u=hassan n=ansible | TASK [postgresql : Install required system packages] *******************************************************************
+2026-03-06 12:38:44,201 p=40467 u=hassan n=ansible | fatal: [db01]: FAILED! => {"changed": false, "msg": "Failed to update apt cache: unknown reason"}
+2026-03-06 12:38:44,202 p=40467 u=hassan n=ansible | PLAY RECAP *************************************************************************************************************
+2026-03-06 12:38:44,202 p=40467 u=hassan n=ansible | db01                       : ok=1    changed=0    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-03-09 10:17:07,812 p=6293 u=hassan n=ansible | db01 | SUCCESS => {
+    "changed": false,
+    "ping": "pong"
+}
+2026-03-09 10:17:12,981 p=6346 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] *******************************************************************************************************************
+2026-03-09 10:17:12,993 p=6346 u=hassan n=ansible | TASK [Gathering Facts] *************************************************************************************************************************
+2026-03-09 10:17:15,549 p=6346 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:17:15,554 p=6346 u=hassan n=ansible | TASK [postgresql : Install required system packages] *******************************************************************************************
+2026-03-09 10:17:27,428 p=6346 u=hassan n=ansible |  [ERROR]: User interrupted execution
+
+2026-03-09 10:17:58,535 p=6500 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] *******************************************************************************************************************
+2026-03-09 10:17:58,544 p=6500 u=hassan n=ansible | TASK [Gathering Facts] *************************************************************************************************************************
+2026-03-09 10:18:01,808 p=6500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:18:01,812 p=6500 u=hassan n=ansible | TASK [postgresql : Install required system packages] *******************************************************************************************
+2026-03-09 10:18:56,625 p=6500 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:18:56,631 p=6500 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT signing key] *********************************************************************************************
+2026-03-09 10:19:00,761 p=6500 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:19:00,766 p=6500 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT repository] **********************************************************************************************
+2026-03-09 10:19:13,060 p=6500 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:19:13,066 p=6500 u=hassan n=ansible | TASK [postgresql : Install PostgreSQL {{ postgresql_version }}] ********************************************************************************
+2026-03-09 10:19:13,078 p=6500 u=hassan n=ansible | fatal: [db01]: FAILED! => {"msg": "The task includes an option with an undefined variable.. 'postgresql_version' is undefined\n\nThe error appears to be in '/home/hassan/Ansible-automation-claude/playbooks/install.yml': line 24, column 3, but may\nbe elsewhere in the file depending on the exact syntax problem.\n\nThe offending line appears to be:\n\n\n- name: Install PostgreSQL {{ postgresql_version }}\n  ^ here\nWe could be wrong, but this one looks like it might be an issue with\nmissing quotes. Always quote template expression brackets when they\nstart a value. For instance:\n\n    with_items:\n      - {{ foo }}\n\nShould be written as:\n\n    with_items:\n      - \"{{ foo }}\"\n"}
+2026-03-09 10:19:13,079 p=6500 u=hassan n=ansible | PLAY RECAP *************************************************************************************************************************************
+2026-03-09 10:19:13,079 p=6500 u=hassan n=ansible | db01                       : ok=4    changed=3    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-03-09 10:23:40,394 p=7646 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] ***************************************************
+2026-03-09 10:23:40,403 p=7646 u=hassan n=ansible | TASK [Gathering Facts] *********************************************************
+2026-03-09 10:23:45,222 p=7646 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:23:45,227 p=7646 u=hassan n=ansible | TASK [postgresql : Install required system packages] ***************************
+2026-03-09 10:23:49,220 p=7646 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:23:49,227 p=7646 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT signing key] *****************************
+2026-03-09 10:23:51,900 p=7646 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:23:51,905 p=7646 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT repository] ******************************
+2026-03-09 10:23:53,912 p=7646 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:23:53,919 p=7646 u=hassan n=ansible | TASK [postgresql : Install PostgreSQL 15] **************************************
+2026-03-09 10:24:20,195 p=7646 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:24:20,201 p=7646 u=hassan n=ansible | TASK [postgresql : Ensure PostgreSQL service is started and enabled] ***********
+2026-03-09 10:24:23,199 p=7646 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:24:23,207 p=7646 u=hassan n=ansible | TASK [postgresql : Deploy postgresql.conf from template] ***********************
+2026-03-09 10:24:27,435 p=7646 u=hassan n=ansible | ERROR! The requested handler 'Restart PostgreSQL' was not found in either the main handlers list nor in the listening handlers list
+2026-03-09 10:25:23,862 p=8061 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] ***************************************************
+2026-03-09 10:25:23,878 p=8061 u=hassan n=ansible | TASK [Gathering Facts] *********************************************************
+2026-03-09 10:25:27,183 p=8061 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:25:27,187 p=8061 u=hassan n=ansible | TASK [postgresql : Install required system packages] ***************************
+2026-03-09 10:25:32,330 p=8061 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:25:32,337 p=8061 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT signing key] *****************************
+2026-03-09 10:25:36,018 p=8061 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:25:36,023 p=8061 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT repository] ******************************
+2026-03-09 10:25:37,936 p=8061 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:25:37,944 p=8061 u=hassan n=ansible | TASK [postgresql : Install PostgreSQL 15] **************************************
+2026-03-09 10:25:42,755 p=8061 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:25:42,766 p=8061 u=hassan n=ansible | TASK [postgresql : Ensure PostgreSQL service is started and enabled] ***********
+2026-03-09 10:25:45,653 p=8061 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:25:45,658 p=8061 u=hassan n=ansible | TASK [postgresql : Deploy postgresql.conf from template] ***********************
+2026-03-09 10:25:51,414 p=8061 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:25:51,418 p=8061 u=hassan n=ansible | TASK [postgresql : Deploy pg_hba.conf from template] ***************************
+2026-03-09 10:25:55,190 p=8061 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:25:55,194 p=8061 u=hassan n=ansible | TASK [postgresql : Create backup directory] ************************************
+2026-03-09 10:25:57,350 p=8061 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:25:57,355 p=8061 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL databases] ********************************
+2026-03-09 10:25:59,681 p=8061 u=hassan n=ansible | An exception occurred during task execution. To see the full traceback, use -vvv. The error was: HINT:  Use the same collation as in the template database, or use template0 as template.
+2026-03-09 10:25:59,682 p=8061 u=hassan n=ansible | [WARNING]: Module remote_tmp /var/lib/postgresql/.ansible/tmp did not exist and
+was created with a mode of 0700, this may cause issues when running as another
+user. To avoid this, create the remote_tmp dir with the correct permissions
+manually
+
+2026-03-09 10:25:59,682 p=8061 u=hassan n=ansible | failed: [db01] (item={'name': 'appdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'}) => {"ansible_loop_var": "item", "changed": false, "item": {"encoding": "UTF-8", "lc_collate": "en_US.UTF-8", "lc_ctype": "en_US.UTF-8", "name": "appdb"}, "msg": "Database query failed: new collation (en_US.UTF-8) is incompatible with the collation of the template database (C.UTF-8)\nHINT:  Use the same collation as in the template database, or use template0 as template.\n"}
+2026-03-09 10:26:01,825 p=8061 u=hassan n=ansible | An exception occurred during task execution. To see the full traceback, use -vvv. The error was: HINT:  Use the same collation as in the template database, or use template0 as template.
+2026-03-09 10:26:01,825 p=8061 u=hassan n=ansible | failed: [db01] (item={'name': 'analyticsdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'}) => {"ansible_loop_var": "item", "changed": false, "item": {"encoding": "UTF-8", "lc_collate": "en_US.UTF-8", "lc_ctype": "en_US.UTF-8", "name": "analyticsdb"}, "msg": "Database query failed: new collation (en_US.UTF-8) is incompatible with the collation of the template database (C.UTF-8)\nHINT:  Use the same collation as in the template database, or use template0 as template.\n"}
+2026-03-09 10:26:01,827 p=8061 u=hassan n=ansible | PLAY RECAP *********************************************************************
+2026-03-09 10:26:01,828 p=8061 u=hassan n=ansible | db01                       : ok=9    changed=2    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-03-09 10:27:13,148 p=8500 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] *************************************************************************
+2026-03-09 10:27:13,156 p=8500 u=hassan n=ansible | TASK [Gathering Facts] *******************************************************************************
+2026-03-09 10:27:18,019 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:18,024 p=8500 u=hassan n=ansible | TASK [postgresql : Install required system packages] *************************************************
+2026-03-09 10:27:22,054 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:22,060 p=8500 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT signing key] ***************************************************
+2026-03-09 10:27:24,816 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:24,821 p=8500 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT repository] ****************************************************
+2026-03-09 10:27:26,569 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:26,576 p=8500 u=hassan n=ansible | TASK [postgresql : Install PostgreSQL 15] ************************************************************
+2026-03-09 10:27:30,316 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:30,321 p=8500 u=hassan n=ansible | TASK [postgresql : Ensure PostgreSQL service is started and enabled] *********************************
+2026-03-09 10:27:33,228 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:33,233 p=8500 u=hassan n=ansible | TASK [postgresql : Deploy postgresql.conf from template] *********************************************
+2026-03-09 10:27:39,069 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:39,074 p=8500 u=hassan n=ansible | TASK [postgresql : Deploy pg_hba.conf from template] *************************************************
+2026-03-09 10:27:41,651 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:41,656 p=8500 u=hassan n=ansible | TASK [postgresql : Create backup directory] **********************************************************
+2026-03-09 10:27:43,089 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:43,094 p=8500 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL databases] ******************************************************
+2026-03-09 10:27:45,173 p=8500 u=hassan n=ansible | changed: [db01] => (item={'name': 'appdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 10:27:47,426 p=8500 u=hassan n=ansible | changed: [db01] => (item={'name': 'analyticsdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 10:27:47,432 p=8500 u=hassan n=ansible | TASK [postgresql : Show created databases] ***********************************************************
+2026-03-09 10:27:49,204 p=8500 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:27:49,212 p=8500 u=hassan n=ansible | TASK [postgresql : Print database list] **************************************************************
+2026-03-09 10:27:49,243 p=8500 u=hassan n=ansible | ok: [db01] => {
+    "msg": "Databases on server: ['postgres', 'appdb', 'template1', 'analyticsdb']"
+}
+2026-03-09 10:27:49,248 p=8500 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL users] **********************************************************
+2026-03-09 10:27:53,143 p=8500 u=hassan n=ansible | changed: [db01] => (item=None)
+2026-03-09 10:27:54,691 p=8500 u=hassan n=ansible | changed: [db01] => (item=None)
+2026-03-09 10:27:54,692 p=8500 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:27:54,699 p=8500 u=hassan n=ansible | TASK [postgresql : Grant privileges to users] ********************************************************
+2026-03-09 10:27:56,366 p=8500 u=hassan n=ansible | changed: [db01] => (item={'name': 'appuser', 'password': 'AppPass123!', 'db': 'appdb', 'priv': 'ALL', 'role_attr_flags': 'LOGIN'})
+2026-03-09 10:27:57,897 p=8500 u=hassan n=ansible | failed: [db01] (item={'name': 'readonly_user', 'password': 'ReadOnly456!', 'db': 'appdb', 'priv': 'SELECT', 'role_attr_flags': 'LOGIN'}) => {"ansible_loop_var": "item", "changed": false, "item": {"db": "appdb", "name": "readonly_user", "password": "ReadOnly456!", "priv": "SELECT", "role_attr_flags": "LOGIN"}, "msg": "Cannot execute SQL 'GRANT SELECT ON database \"appdb\" TO \"readonly_user\";': invalid privilege type SELECT for database\n"}
+2026-03-09 10:27:57,899 p=8500 u=hassan n=ansible | PLAY RECAP *******************************************************************************************
+2026-03-09 10:27:57,899 p=8500 u=hassan n=ansible | db01                       : ok=13   changed=2    unreachable=0    failed=1    skipped=0    rescued=0    ignored=0   
+2026-03-09 10:28:31,213 p=8883 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] ***************************************************
+2026-03-09 10:28:31,223 p=8883 u=hassan n=ansible | TASK [Gathering Facts] *********************************************************
+2026-03-09 10:28:34,508 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:28:34,512 p=8883 u=hassan n=ansible | TASK [postgresql : Install required system packages] ***************************
+2026-03-09 10:28:38,941 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:28:38,946 p=8883 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT signing key] *****************************
+2026-03-09 10:28:42,228 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:28:42,234 p=8883 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT repository] ******************************
+2026-03-09 10:28:47,605 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:28:47,612 p=8883 u=hassan n=ansible | TASK [postgresql : Install PostgreSQL 15] **************************************
+2026-03-09 10:28:51,431 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:28:51,435 p=8883 u=hassan n=ansible | TASK [postgresql : Ensure PostgreSQL service is started and enabled] ***********
+2026-03-09 10:28:55,703 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:28:55,711 p=8883 u=hassan n=ansible | TASK [postgresql : Deploy postgresql.conf from template] ***********************
+2026-03-09 10:28:59,160 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:28:59,164 p=8883 u=hassan n=ansible | TASK [postgresql : Deploy pg_hba.conf from template] ***************************
+2026-03-09 10:29:01,661 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:29:01,666 p=8883 u=hassan n=ansible | TASK [postgresql : Create backup directory] ************************************
+2026-03-09 10:29:03,112 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:29:03,117 p=8883 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL databases] ********************************
+2026-03-09 10:29:04,776 p=8883 u=hassan n=ansible | ok: [db01] => (item={'name': 'appdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 10:29:06,302 p=8883 u=hassan n=ansible | ok: [db01] => (item={'name': 'analyticsdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 10:29:06,307 p=8883 u=hassan n=ansible | TASK [postgresql : Show created databases] *************************************
+2026-03-09 10:29:08,188 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:29:08,196 p=8883 u=hassan n=ansible | TASK [postgresql : Print database list] ****************************************
+2026-03-09 10:29:08,226 p=8883 u=hassan n=ansible | ok: [db01] => {
+    "msg": "Databases on server: ['postgres', 'template1', 'analyticsdb', 'appdb']"
+}
+2026-03-09 10:29:08,230 p=8883 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL users] ************************************
+2026-03-09 10:29:10,535 p=8883 u=hassan n=ansible | ok: [db01] => (item=None)
+2026-03-09 10:29:12,757 p=8883 u=hassan n=ansible | ok: [db01] => (item=None)
+2026-03-09 10:29:12,758 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:29:12,764 p=8883 u=hassan n=ansible | TASK [postgresql : Grant database privileges to users] *************************
+2026-03-09 10:29:14,426 p=8883 u=hassan n=ansible | ok: [db01] => (item={'name': 'appuser', 'password': 'AppPass123!', 'db': 'appdb', 'priv': 'ALL', 'role_attr_flags': 'LOGIN'})
+2026-03-09 10:29:15,957 p=8883 u=hassan n=ansible | changed: [db01] => (item={'name': 'readonly_user', 'password': 'ReadOnly456!', 'db': 'appdb', 'priv': 'SELECT', 'role_attr_flags': 'LOGIN'})
+2026-03-09 10:29:15,962 p=8883 u=hassan n=ansible | TASK [postgresql : Grant table privileges to readonly_user] ********************
+2026-03-09 10:29:18,045 p=8883 u=hassan n=ansible | ok: [db01]
+2026-03-09 10:29:18,051 p=8883 u=hassan n=ansible | TASK [postgresql : Deploy backup script] ***************************************
+2026-03-09 10:29:25,028 p=8883 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:29:25,035 p=8883 u=hassan n=ansible | TASK [postgresql : Schedule daily backup via cron] *****************************
+2026-03-09 10:29:26,570 p=8883 u=hassan n=ansible | changed: [db01]
+2026-03-09 10:29:26,577 p=8883 u=hassan n=ansible | PLAY RECAP *********************************************************************
+2026-03-09 10:29:26,578 p=8883 u=hassan n=ansible | db01                       : ok=17   changed=3    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-03-09 14:22:03,900 p=47711 u=hassan n=ansible | db01 | SUCCESS => {
+    "changed": false,
+    "ping": "pong"
+}
+2026-03-09 14:27:12,178 p=48657 u=hassan n=ansible | db01 | CHANGED | rc=0 >>
+● postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/usr/lib/systemd/system/postgresql.service; enabled; preset: enabled)
+     Active: active (exited) since Mon 2026-03-09 14:24:09 UTC; 4h 3min ago
+   Main PID: 16597 (code=exited, status=0/SUCCESS)
+        CPU: 1ms
+
+Mar 09 14:24:09 ip-10-0-102-130 systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Mar 09 14:24:09 ip-10-0-102-130 systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+
+2026-03-09 14:27:32,320 p=48737 u=hassan n=ansible | db01 | FAILED | rc=1 >>
+Error: Invalid data directory for cluster 15 mainnon-zero return code
+
+2026-03-09 14:27:54,947 p=48818 u=hassan n=ansible | db01 | FAILED | rc=1 >>
+Error: Invalid data directory for cluster 15 mainnon-zero return code
+
+2026-03-09 15:18:11,954 p=58028 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] ***************************************************
+2026-03-09 15:18:11,977 p=58028 u=hassan n=ansible | TASK [Gathering Facts] *********************************************************
+2026-03-09 15:18:20,040 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:20,047 p=58028 u=hassan n=ansible | TASK [postgresql : Install required system packages] ***************************
+2026-03-09 15:18:30,989 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:31,008 p=58028 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT signing key] *****************************
+2026-03-09 15:18:34,946 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:34,956 p=58028 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT repository] ******************************
+2026-03-09 15:18:37,771 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:37,781 p=58028 u=hassan n=ansible | TASK [postgresql : Install PostgreSQL 15] **************************************
+2026-03-09 15:18:42,275 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:42,283 p=58028 u=hassan n=ansible | TASK [postgresql : Ensure PostgreSQL service is started and enabled] ***********
+2026-03-09 15:18:45,469 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:45,486 p=58028 u=hassan n=ansible | TASK [postgresql : Deploy postgresql.conf from template] ***********************
+2026-03-09 15:18:49,414 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:49,425 p=58028 u=hassan n=ansible | TASK [postgresql : Deploy pg_hba.conf from template] ***************************
+2026-03-09 15:18:55,833 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:55,841 p=58028 u=hassan n=ansible | TASK [postgresql : Create backup directory] ************************************
+2026-03-09 15:18:58,138 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:18:58,146 p=58028 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL databases] ********************************
+2026-03-09 15:19:00,786 p=58028 u=hassan n=ansible | ok: [db01] => (item={'name': 'appdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 15:19:02,971 p=58028 u=hassan n=ansible | ok: [db01] => (item={'name': 'analyticsdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 15:19:02,983 p=58028 u=hassan n=ansible | TASK [postgresql : Show created databases] *************************************
+2026-03-09 15:19:05,596 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:19:05,613 p=58028 u=hassan n=ansible | TASK [postgresql : Print database list] ****************************************
+2026-03-09 15:19:05,662 p=58028 u=hassan n=ansible | ok: [db01] => {
+    "msg": "Databases on server: ['postgres', 'template1', 'analyticsdb', 'appdb']"
+}
+2026-03-09 15:19:05,671 p=58028 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL users] ************************************
+2026-03-09 15:19:08,318 p=58028 u=hassan n=ansible | ok: [db01] => (item=None)
+2026-03-09 15:19:10,663 p=58028 u=hassan n=ansible | ok: [db01] => (item=None)
+2026-03-09 15:19:10,665 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:19:10,676 p=58028 u=hassan n=ansible | TASK [postgresql : Grant database privileges to users] *************************
+2026-03-09 15:19:13,363 p=58028 u=hassan n=ansible | ok: [db01] => (item={'name': 'appuser', 'password': 'AppPass123!', 'db': 'appdb', 'priv': 'ALL', 'role_attr_flags': 'LOGIN'})
+2026-03-09 15:19:15,644 p=58028 u=hassan n=ansible | ok: [db01] => (item={'name': 'readonly_user', 'password': 'ReadOnly456!', 'db': 'appdb', 'priv': 'SELECT', 'role_attr_flags': 'LOGIN'})
+2026-03-09 15:19:15,653 p=58028 u=hassan n=ansible | TASK [postgresql : Grant table privileges to readonly_user] ********************
+2026-03-09 15:19:17,892 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:19:17,900 p=58028 u=hassan n=ansible | TASK [postgresql : Deploy backup script] ***************************************
+2026-03-09 15:19:21,929 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:19:21,938 p=58028 u=hassan n=ansible | TASK [postgresql : Schedule daily backup via cron] *****************************
+2026-03-09 15:19:24,342 p=58028 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:19:24,353 p=58028 u=hassan n=ansible | PLAY RECAP *********************************************************************
+2026-03-09 15:19:24,354 p=58028 u=hassan n=ansible | db01                       : ok=17   changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-03-09 15:19:45,027 p=58464 u=hassan n=ansible | db01 | FAILED | rc=1 >>
+Error: Invalid data directory for cluster 15 mainnon-zero return code
+
+2026-03-09 15:41:57,052 p=62793 u=hassan n=ansible | PLAY [Full PostgreSQL Setup] ***************************************************
+2026-03-09 15:41:57,083 p=62793 u=hassan n=ansible | TASK [Gathering Facts] *********************************************************
+2026-03-09 15:42:06,565 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:06,574 p=62793 u=hassan n=ansible | TASK [postgresql : Install required system packages] ***************************
+2026-03-09 15:42:11,261 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:11,272 p=62793 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT signing key] *****************************
+2026-03-09 15:42:15,313 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:15,322 p=62793 u=hassan n=ansible | TASK [postgresql : Add PostgreSQL APT repository] ******************************
+2026-03-09 15:42:18,317 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:18,327 p=62793 u=hassan n=ansible | TASK [postgresql : Install PostgreSQL 15] **************************************
+2026-03-09 15:42:23,011 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:23,019 p=62793 u=hassan n=ansible | TASK [postgresql : Ensure PostgreSQL service is started and enabled] ***********
+2026-03-09 15:42:26,394 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:26,405 p=62793 u=hassan n=ansible | TASK [postgresql : Deploy postgresql.conf from template] ***********************
+2026-03-09 15:42:30,315 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:30,325 p=62793 u=hassan n=ansible | TASK [postgresql : Deploy pg_hba.conf from template] ***************************
+2026-03-09 15:42:34,059 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:34,069 p=62793 u=hassan n=ansible | TASK [postgresql : Create backup directory] ************************************
+2026-03-09 15:42:39,143 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:39,151 p=62793 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL databases] ********************************
+2026-03-09 15:42:41,768 p=62793 u=hassan n=ansible | ok: [db01] => (item={'name': 'appdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 15:42:43,925 p=62793 u=hassan n=ansible | ok: [db01] => (item={'name': 'analyticsdb', 'encoding': 'UTF-8', 'lc_collate': 'en_US.UTF-8', 'lc_ctype': 'en_US.UTF-8'})
+2026-03-09 15:42:43,937 p=62793 u=hassan n=ansible | TASK [postgresql : Show created databases] *************************************
+2026-03-09 15:42:46,335 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:46,353 p=62793 u=hassan n=ansible | TASK [postgresql : Print database list] ****************************************
+2026-03-09 15:42:46,403 p=62793 u=hassan n=ansible | ok: [db01] => {
+    "msg": "Databases on server: ['postgres', 'template1', 'analyticsdb', 'appdb']"
+}
+2026-03-09 15:42:46,410 p=62793 u=hassan n=ansible | TASK [postgresql : Create PostgreSQL users] ************************************
+2026-03-09 15:42:48,903 p=62793 u=hassan n=ansible | ok: [db01] => (item=None)
+2026-03-09 15:42:51,262 p=62793 u=hassan n=ansible | ok: [db01] => (item=None)
+2026-03-09 15:42:51,263 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:51,274 p=62793 u=hassan n=ansible | TASK [postgresql : Grant database privileges to users] *************************
+2026-03-09 15:42:53,803 p=62793 u=hassan n=ansible | ok: [db01] => (item={'name': 'appuser', 'password': 'AppPass123!', 'db': 'appdb', 'priv': 'ALL', 'role_attr_flags': 'LOGIN'})
+2026-03-09 15:42:56,049 p=62793 u=hassan n=ansible | ok: [db01] => (item={'name': 'readonly_user', 'password': 'ReadOnly456!', 'db': 'appdb', 'priv': 'SELECT', 'role_attr_flags': 'LOGIN'})
+2026-03-09 15:42:56,058 p=62793 u=hassan n=ansible | TASK [postgresql : Grant table privileges to readonly_user] ********************
+2026-03-09 15:42:58,398 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:42:58,407 p=62793 u=hassan n=ansible | TASK [postgresql : Deploy backup script] ***************************************
+2026-03-09 15:43:02,151 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:43:02,161 p=62793 u=hassan n=ansible | TASK [postgresql : Schedule daily backup via cron] *****************************
+2026-03-09 15:43:04,563 p=62793 u=hassan n=ansible | ok: [db01]
+2026-03-09 15:43:04,575 p=62793 u=hassan n=ansible | PLAY RECAP *********************************************************************
+2026-03-09 15:43:04,575 p=62793 u=hassan n=ansible | db01                       : ok=17   changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

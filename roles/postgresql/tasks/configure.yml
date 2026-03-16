@@ -1,0 +1,26 @@
+---
+- name: Deploy postgresql.conf from template
+  template:
+    src: postgresql.conf.j2
+    dest: "/etc/postgresql/15/main/postgresql.conf"
+    owner: postgres
+    group: postgres
+    mode: "0644"
+  notify: Restart PostgreSQL
+
+- name: Deploy pg_hba.conf from template
+  template:
+    src: pg_hba.conf.j2
+    dest: "/etc/postgresql/15/main/pg_hba.conf"
+    owner: postgres
+    group: postgres
+    mode: "0640"
+  notify: Reload PostgreSQL
+
+- name: Create backup directory
+  file:
+    path: /var/backups/postgresql
+    state: directory
+    owner: postgres
+    group: postgres
+    mode: "0750"
